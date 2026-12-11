@@ -1,0 +1,8 @@
+.env
+dashboards_config.json
+dashboard_data.json
+dashboard_data_*.json
+login_logs.json
+webhook_logs.txt
+dist.zip
+*.log

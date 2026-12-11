@@ -1,0 +1,31 @@
+{
+  "account": {
+    "balance": "125000",
+    "amount_spent": "482000",
+    "currency": "BRL"
+  },
+  "last_sync": "2026-12-11 12:00:00",
+  "campaigns": [
+    {
+      "id": "12000000000001",
+      "name": "CBO - Exemplo Produto Digital [Escala]",
+      "status": "ACTIVE",
+      "daily_budget": 15000,
+      "spend": 142.8,
+      "impressions": 11420,
+      "clicks": 318,
+      "purchases": 14,
+      "revenue": 418.6
+    }
+  ],
+  "sales_webhooks": [
+    {
+      "tx_id": "TX-SAMPLE-001",
+      "status": "Pago",
+      "amount": 29.9,
+      "utm_campaign": "12000000000001",
+      "timestamp": "2026-12-11 11:45:00"
+    }
+  ],
+  "rules": []
+}
